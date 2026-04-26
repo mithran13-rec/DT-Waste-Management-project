@@ -1,0 +1,82 @@
+{
+  "training_modules": [
+    {
+      "id": 1,
+      "title": "Segregation Basics"
+    },
+    {
+      "id": 2,
+      "title": "Home Composting"
+    },
+    {
+      "id": 3,
+      "title": "Re-use & Recycling"
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Biomethanization Plant",
+      "city": "Sample City"
+    },
+    {
+      "name": "Recycling Centre",
+      "city": "Sample City"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "veh-1",
+      "lat": 12.9716,
+      "lon": 77.5946,
+      "status": "collecting"
+    },
+    {
+      "id": "veh-2",
+      "lat": 12.975,
+      "lon": 77.59,
+      "status": "idle"
+    }
+  ],
+  "orders": [],
+  "citizens": [
+    {
+      "name": "Mithran",
+      "address": "chennai",
+      "phone": "9952919350"
+    }
+  ],
+  "users": [
+    {
+      "username": "xxx",
+      "password": "scrypt:32768:8:1$engJWOY53uRfQPh5$4446e5b7f37a33a80a3eab933948e513e40451dfbd6d3b197e75ae7b07ff2ea5209c3532d7902df209bd2de7a33da9117553b0fdf9c396d8cd262a3b684e2add",
+      "role": "admin"
+    },
+    {
+      "username": "monkey",
+      "password": "scrypt:32768:8:1$ypdbDC1nXEVDzNeB$cf413ed8d52cfedf5a8b3d4d524373f3140f7726ec20fa22582be8bb180cd3d0964cce8061606c81b5ee3e380f77638516751a27e062b42cf123f05f0eed2efd",
+      "role": "user"
+    }
+  ],
+  "reports": [
+    {
+      "lat": "1313",
+      "lon": "232",
+      "note": "lot of waste very stressful",
+      "photo": "sign_nptel.jpg"
+    },
+    {
+      "area": "Alwarthirunagar",
+      "locality": "Chennai",
+      "landmark": "near megamart ",
+      "note": "pls send someone to clean i cant digest this very stressful ",
+      "photo": "dustbin.jpg"
+    },
+    {
+      "area": "nsk nagar",
+      "locality": "perambur",
+      "landmark": "near dmk mla office",
+      "note": "very large amout of wastes with bad smell",
+      "photo": "icedarker_chess.jpg"
+    }
+  ]
+}
